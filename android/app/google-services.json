@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "258067947654",
+    "project_id": "studyplan-17a4a",
+    "storage_bucket": "studyplan-17a4a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:258067947654:android:587e9bd9cbe699ba10f107",
+        "android_client_info": {
+          "package_name": "com.studyplan.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "258067947654-icc0ddcfvfv9sjr4usidcdl7cmutratm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.studyplan.app",
+            "certificate_hash": "89331d21ad8404252862c6b9cf399d69ce705e33"
+          }
+        },
+        {
+          "client_id": "258067947654-3fmlul77q81h66qjdal7n6rhethfph2l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTwYMDmxP_jzKjSwCaM8LlBAk3YFq37G4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "258067947654-3fmlul77q81h66qjdal7n6rhethfph2l.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
